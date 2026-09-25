@@ -14,7 +14,7 @@ Claw Lite 的做法是把门槛搬进安装包：不打包额外的 node 二进�
 
 ## 二、开发侧：dsh 会话就是开发入口
 
-![dsh web 新会话界面（预览版）](images/1.png)
+![dsh web 新会话界面（预览版）](https://github.com/trexwb/clawLite/blob/main/docs/images/1.png)
 
 上图是 dsh web 的新会话界面（预览版）：中央是「描述你想要构建的内容…」输入框，右下角可选择模型（截图中为 DeepSeek-V41-Flash High）。Claw Lite 的源码与构建脚本，都是在这类会话里一轮轮生成、修改、验证出来的。
 
@@ -30,7 +30,7 @@ Claw Lite 的做法是把门槛搬进安装包：不打包额外的 node 二进�
 
 ## 三、产物侧：Claw Lite 主控制面板
 
-![Claw Lite 主控制面板](images/0.png)
+![Claw Lite 主控制面板](https://github.com/trexwb/clawLite/blob/main/docs/images/0.png)
 
 上图是 Claw Lite 的主控制面板：状态胶囊显示「已就绪 · 未启动」，下方是启动 / 停止 / 重启三个动作按钮，再往下是访问地址输入框与「复制」「打开界面」按钮。它对应的正是 dsh 托管链路：
 
