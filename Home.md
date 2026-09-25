@@ -2,7 +2,7 @@
 
 **Claw Lite 是 DeepSeek Harness（dsh）的桌面宿主。** 它把官方 `@deepseek-ai/dsh` 依赖树本地化打包进 Electron 应用，用户**无需单独安装 Node 环境**即可直接使用 dsh web。
 
-![Claw Lite 主控制面板](images/0.png)
+![Claw Lite 主控制面板](https://github.com/trexwb/clawLite/blob/main/docs/images/0.png)
 
 ## 这是什么
 
